@@ -1,0 +1,33 @@
+#version: '3.8'
+
+#services:
+# mongodb:
+#  image: mongo:latest
+# container_name: smartbuy_mongodb
+#restart: unless-stopped
+## environment:
+##  MONGO_INITDB_ROOT_USERNAME: admin
+##   MONGO_INITDB_ROOT_PASSWORD: password
+##   MONGO_INITDB_DATABASE: smartbuy
+#ports:
+# - "27017:27017"
+#volumes:
+# - mongodb_data:/data/db
+
+#volumes:
+# mongodb_data:
+
+version: '3.8'
+services:
+  db:
+    image: mongo:7.0 # Official MongoDB image
+    container_name: smartbuy-mongo
+    ports:
+      - '27017:27017' # Maps container port to your Mac's localhost:27017
+    volumes:
+      - mongo-data:/data/db # Saves your DB data locally
+    environment:
+      - MONGO_INITDB_DATABASE=smartbuy # Creates 'smartbuy' DB on start
+
+volumes:
+  mongo-data: # Named volume for persistence

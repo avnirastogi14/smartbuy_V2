@@ -1,0 +1,18 @@
+# Python cache
+__pycache__/
+*.pyc
+
+# Environment files
+.env
+.env.local
+
+# Virtual environment
+venv/
+.env/
+
+# Data dumps (optional)
+*.db
+*.sqlite3
+
+# Mac files
+.DS_Store

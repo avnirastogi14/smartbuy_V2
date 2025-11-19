@@ -1,0 +1,13 @@
+backend/sem5_minor/
+backend/venv/
+backend/.env
+__pycache__/
+*.pyc
+
+# FRONTEND
+smartbuy-frontend/node_modules/
+smartbuy-frontend/dist/
+smartbuy-frontend/.vite/
+
+# SYSTEM
+.DS_Store
